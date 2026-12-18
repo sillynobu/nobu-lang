@@ -1,0 +1,33 @@
+Unit test exit code: 0
+test_array_and_object (test_nobu.NobuTests.test_array_and_object) ... ok
+test_condition (test_nobu.NobuTests.test_condition) ... ok
+test_function (test_nobu.NobuTests.test_function) ... ok
+test_loop (test_nobu.NobuTests.test_loop) ... ok
+test_output_and_math (test_nobu.NobuTests.test_output_and_math) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+
+Example exit code: 0
+Example output:
+Name: nobu
+Age: 16
+Learning: True
+No value: None
+Total: 20
+Remainder: 2
+Is age at least 13? True
+Not an adult yet
+First score: 10
+Number of scores: 3
+Player: Nobu
+Level: 4
+Counter: 1
+Counter: 2
+Counter: 3
+Score: 10
+Score: 20
+Score: 30
+7 + 8 = 15

@@ -1,0 +1,3 @@
+store username = "nobu"
+
+say("Name:", username)

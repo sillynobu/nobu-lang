@@ -1,0 +1,59 @@
+# 1. Variables and data types
+store username = "nobu"
+store age = 16
+store height = 1.70
+store is_learning = true
+store nothing_here = nil
+
+say("Name:", username)
+say("Age:", age)
+say("Learning:", is_learning)
+say("No value:", nothing_here)
+
+# 2. Operators
+store total = 10 + 5 * 2
+store remainder = 17 % 3
+say("Total:", total)
+say("Remainder:", remainder)
+say("Is age at least 13?", age >= 13)
+
+# 3. Conditions
+when (age >= 18) {
+    say("Adult")
+} elsewise {
+    say("Not an adult yet")
+}
+
+# 4. Arrays
+store scores = [10, 20, 30]
+say("First score:", scores[0])
+say("Number of scores:", size(scores))
+
+# 5. Objects
+store player = thing {
+    name: "Nobu",
+    level: 4,
+    active: true
+}
+say("Player:", player.name)
+say("Level:", player.level)
+
+# 6. Loop while condition is true
+store counter = 1
+loop (counter <= 3) {
+    say("Counter:", counter)
+    counter += 1
+}
+
+# 7. Loop through an array
+each score in scores {
+    say("Score:", score)
+}
+
+# 8. Functions
+task add(a, b) {
+    send a + b
+}
+
+store answer = add(7, 8)
+say("7 + 8 =", answer)
